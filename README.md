@@ -1,5 +1,7 @@
 # midjourney-api-client
 
+> **The old Midjourney API has ended.** The Midjourney API of useapi.net that worked through your own Discord account ended on June 24, 2026. Midjourney V8.2 and Niji V7 images now work through our PixVerse API, with vary and upscale: see [Midjourney API: How to Make Midjourney Images from Code](https://useapi.net/docs/articles/midjourney-api) and [POST /images/create](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create#midjourney-images). You need a PixVerse plan, Standard or higher, and no Midjourney subscription or Discord. The client library below is kept as it was, for the ended API.
+
 This package contains Python client library for Midjourney API by [useapi.net](https://useapi.net).  
 
 [Useapi.net](https://useapi.net)  provides a simple, reliable and affordable way to use [Midjourney](https://midjourney.com/) via standard REST API.
